@@ -21,3 +21,6 @@ inspired by Nykaa.
 
 ## Project Management
 GitHub and Asana
+
+
+Project Status: Development Started
